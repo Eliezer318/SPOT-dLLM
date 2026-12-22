@@ -5,7 +5,7 @@ title: "SPOT-dLLM"
 authors:
   - given-names: "Eliezer"
     family-names: "Shlomi"
-    affiliation: "Technion – Israel Institute of Technology; INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev"
+    affiliation: "INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev"
     orcid: "https://orcid.org/0009-0004-6587-9594"
   - given-names: "Eliron"
     family-names: "Rahimi"
@@ -37,7 +37,7 @@ preferred-citation:
   authors:
     - given-names: "Eliezer"
       family-names: "Shlomi"
-      affiliation: "Technion – Israel Institute of Technology; INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev"
+      affiliation: "INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev"
       orcid: "https://orcid.org/0009-0004-6587-9594"
     - given-names: "Eliron"
       family-names: "Rahimi"

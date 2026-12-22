@@ -8,7 +8,7 @@
 
 # On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction
 
-**Eliezer Shlomi**<sup>1,2\*</sup>, **Eliron Rahimi**<sup>1,2\*</sup>, **Avi Mendelson**<sup>1</sup>, **Chaim Baskin**<sup>2</sup>
+**Eliezer Shlomi**<sup>2\*</sup>, **Eliron Rahimi**<sup>1,2\*</sup>, **Avi Mendelson**<sup>1</sup>, **Chaim Baskin**<sup>2</sup>
 
 <sup>1</sup>Technion – Israel Institute of Technology<br>
 <sup>2</sup>INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev
