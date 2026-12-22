@@ -52,7 +52,7 @@ SDAR-8B at block width 32, SDAR-4B, SDAR-1.7B and LLaDA2.0-mini, with transfer t
 
 ## Publication status
 
-Preprint on arXiv (2610.22543, 2026-10-15).
+Accepted to ICLR 2027. Preprint on arXiv (2610.22543, 2026-10-15).
 
 ## Questions and answers
 
