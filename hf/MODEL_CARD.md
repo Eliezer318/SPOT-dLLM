@@ -22,6 +22,8 @@ Eliezer Shlomi<sup>2\*</sup>, Eliron Rahimi<sup>1,2\*</sup>, Avi Mendelson<sup>1
 <sup>1</sup>Technion – Israel Institute of Technology<br>
 <sup>2</sup>INSIGHT Lab, School of Electrical and Computer Engineering, Ben-Gurion University of the Negev
 
+**ICLR 2027**
+
 <sub><sup>\*</sup>Equal contribution. Correspondence: eliezers@post.bgu.ac.il, elironrahimi@campus.technion.ac.il</sub>
 
 [![Project page](https://img.shields.io/badge/Project-page-1D4ED8)](https://eliezershlomi.com/SPOT-dLLM/)
@@ -41,7 +43,7 @@ commits next. SPOT grows those predictions into a tree of candidate block states
 whole tree in one forward, exactly: an accepted state equals the target's own next state, and
 coupled-noise match keeps this exact at any temperature. On SDAR-8B this cuts target passes by up to 6.8× and
 reaches up to 3.4× the throughput of standard decoding, with the target's output unchanged.
-Paper: [arXiv:2610.22543](https://arxiv.org/abs/2610.22543).
+Paper: ICLR 2027, [arXiv:2610.22543](https://arxiv.org/abs/2610.22543).
 
 ## Files
 
