@@ -15,7 +15,7 @@
 
 **ICLR 2027**
 
-<sub><sup>\*</sup>Equal contribution. Correspondence: eliezershlomi0x@gmail.com, elironrahimi@campus.technion.ac.il</sub>
+<sub><sup>\*</sup>Equal contribution. Correspondence: eliezers@post.bgu.ac.il, elironrahimi@campus.technion.ac.il</sub>
 
 [![Project page](https://img.shields.io/badge/Project-page-1D4ED8)](https://eliezershlomi.com/SPOT-dLLM/)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.22543-B31B1B)](https://arxiv.org/abs/2610.22543)
